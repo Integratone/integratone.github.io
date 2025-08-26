@@ -1,29 +1,22 @@
 ---
 layout: post
-title:  "Welcome to Jekyll!"
+title:  "First Post!"
 date:   2025-08-26 15:12:25 -0400
 categories: jekyll update
 ---
-You’ll find this post in your `_posts` directory. Go ahead and edit it and re-build the site to see your changes. You can rebuild the site in many different ways, but the most common way is to run `jekyll serve`, which launches a web server and auto-regenerates your site when a file is updated.
 
-Jekyll requires blog post files to be named according to the following format:
+This is just a test post to get used to using Github Pages. We'll see how far this goes...
 
-`YEAR-MONTH-DAY-title.MARKUP`
+## Testing adding code!
+{% highlight r %}
+x <- c(1, 2, 3, 4, 5)
+mean(x)
+#=> takes the arithmetic average of 1:5
 
-Where `YEAR` is a four-digit number, `MONTH` and `DAY` are both two-digit numbers, and `MARKUP` is the file extension representing the format used in the file. After that, include the necessary front matter. Take a look at the source for this post to get an idea about how it works.
-
-Jekyll also offers powerful support for code snippets:
-
-{% highlight ruby %}
-def print_hi(name)
-  puts "Hi, #{name}"
-end
-print_hi('Tom')
-#=> prints 'Hi, Tom' to STDOUT.
 {% endhighlight %}
 
-Check out the [Jekyll docs][jekyll-docs] for more info on how to get the most out of Jekyll. File all bugs/feature requests at [Jekyll’s GitHub repo][jekyll-gh]. If you have questions, you can ask them on [Jekyll Talk][jekyll-talk].
+Check out the [my LinkedIn][jekyll-docs]. Or even my [Facebook][jekyll-gh]. Feel free to reach out to my email qcoppola9@gmail.com.
 
-[jekyll-docs]: https://jekyllrb.com/docs/home
-[jekyll-gh]:   https://github.com/jekyll/jekyll
-[jekyll-talk]: https://talk.jekyllrb.com/
+[jekyll-docs]: https://www.linkedin.com/in/quentincoppola/
+[jekyll-gh]:   https://www.youtube.com/watch?v=dQw4w9WgXcQ
+<!-- [jekyll-talk]: https://talk.jekyllrb.com/ -->
